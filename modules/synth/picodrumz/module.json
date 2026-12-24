@@ -1,0 +1,9 @@
+{
+    "display" : "PicoDrumz",
+    "parameters" :  [ 
+    ],
+    "pages" : [ 
+        ["pg_main","Main",[]],
+    ]
+}
+

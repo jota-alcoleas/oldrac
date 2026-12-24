@@ -1,0 +1,62 @@
+#N canvas 0 0 1590 847.031 10;
+#X obj 250 635 tgl 26 0 empty empty empty 17 7 0 10 #fcfcfc #000000
+#000000 0 1;
+#X text 5 5 NOISEBOB ELECTRONICS;
+#X obj 110 390 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 200 390 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 300 390 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 115 305 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 205 305 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 300 305 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 145 780 s kickBangIn;
+#X obj 235 780 s snareBangIn;
+#X obj 325 780 s hihatBangIn;
+#X obj 115 335 s kickBangIn;
+#X obj 205 335 s snareBangIn;
+#X obj 300 335 s hihatBangIn;
+#X obj 110 360 r kickBangOut;
+#X obj 200 360 r snareBangOut;
+#X obj 300 360 r hihatBangOut;
+#X obj 105 500 catch~ kickOut;
+#X obj 205 500 catch~ snareOut;
+#X obj 305 500 catch~ hihatOut;
+#X text 5 55 v. 0.1;
+#X text 5 30 picodrumz;
+#X obj 270 135 picodrumz;
+#X text 115 265 bangs in and out are sent and returned;
+#X obj 105 535 dac~;
+#X obj 205 530 dac~;
+#X obj 300 530 dac~;
+#X obj 147 740 metro 400;
+#X obj 235 740 metro 800;
+#X obj 325 740 metro 200;
+#X text 105 450 there is an outlet~ for each part but they are also
+thrown~;
+#X text 270 110 KICK;
+#X text 305 110 SNARE;
+#X text 345 110 HIHAT;
+#X text 30 105 extremely minimal drumkit;
+#X connect 0 0 27 0;
+#X connect 0 0 28 0;
+#X connect 0 0 29 0;
+#X connect 5 0 11 0;
+#X connect 6 0 12 0;
+#X connect 7 0 13 0;
+#X connect 14 0 2 0;
+#X connect 15 0 3 0;
+#X connect 16 0 4 0;
+#X connect 17 0 24 0;
+#X connect 17 0 24 1;
+#X connect 18 0 25 1;
+#X connect 18 0 25 0;
+#X connect 19 0 26 0;
+#X connect 19 0 26 1;
+#X connect 27 0 8 0;
+#X connect 28 0 9 0;
+#X connect 29 0 10 0;

@@ -1,0 +1,27 @@
+#N canvas -1 26 721 847 10;
+#X obj 304 186 r notesIn-\$1;
+#X obj 304 491 s notesOut-\$1;
+#X obj 25 186 inlet~ inL-\$1;
+#X obj 135 186 inlet~ inR-\$1;
+#X obj 27 491 outlet~ outL-\$1;
+#X obj 136 491 outlet~ outR-\$1;
+#X obj 505 188 r auxIn-\$1;
+#X obj 504 211 r expIn-\$1;
+#X obj 503 238 r fsIn-\$1;
+#N canvas 80 25 1360 847 synth 1;
+#X obj 57 84 inlet;
+#X obj 328 91 inlet ctrl;
+#X obj 180 360 picodrumz;
+#X obj 120 470 outlet~;
+#X obj 194 235 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X connect 0 0 4 0;
+#X connect 2 0 3 0;
+#X connect 4 0 2 0;
+#X restore 62 315 pd synth;
+#X obj 405 186 r ctrlIn-\$1;
+#X obj 405 491 s ctrlOut-\$1;
+#X connect 0 0 9 0;
+#X connect 9 0 4 0;
+#X connect 9 0 5 0;
+#X connect 10 0 9 1;
