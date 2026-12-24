@@ -1,4 +1,4 @@
-#N canvas 814 260 1455 824 10;
+#N canvas 0 48 1440 824 10;
 #N canvas 424 366 478 366 pmosc 0;
 #X obj 119 199 cos~;
 #X obj 119 167 +~;
@@ -142,24 +142,15 @@
 #X obj 517 241 *~ 1;
 #X obj 317 304 r \$0-mod;
 #X msg 402 500 0.5;
-#X obj 599 193 r \$0-decay;
+#X obj 589 183 r \$0-decay;
 #X obj 960 227 u_dispatch \$0 decay;
 #X obj 599 321 r \$0-decay;
 #N canvas 172 83 586 377 LICENSE-GPL 0;
-#X text 57 88 This program is free software: you can redistribute it
-and/or modify it under the terms of the GNU General Public License
-as published by the Free Software Foundation \, either version 3 of
-the License \, or (at your option) any later version.;
-#X text 58 168 This program is distributed in the hope that it will
-be useful \, but WITHOUT ANY WARRANTY \; without even the implied warranty
-of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
-General Public License for more details.;
-#X text 57 261 You should have received a copy of the GNU General Public
-License along with this program. If not \, see <http://www.gnu.org/licenses/>.
-;
+#X text 57 88 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation \, either version 3 of the License \, or (at your option) any later version.;
+#X text 58 168 This program is distributed in the hope that it will be useful \, but WITHOUT ANY WARRANTY \; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.;
+#X text 57 261 You should have received a copy of the GNU General Public License along with this program. If not \, see <http://www.gnu.org/licenses/>.;
 #X text 61 54 Copyright (C) 2009 \, Reality Jockey Ltd.;
-#X text 60 325 See the file LICENSE.txt for the full license text.
-;
+#X text 60 325 See the file LICENSE.txt for the full license text.;
 #X restore 1092 49 pd LICENSE-GPL;
 #X obj 317 333 lop~ 5;
 #X obj 255 396 *~;
@@ -181,6 +172,8 @@ License along with this program. If not \, see <http://www.gnu.org/licenses/>.
 #X obj 387 188 * 2;
 #X obj 429 122 route 0 2 123;
 #X msg 481 153 0;
+#X obj 659 183 r \$0-release;
+#X obj 669 321 r \$0-release;
 #X connect 0 0 1 1;
 #X connect 1 0 37 1;
 #X connect 2 0 62 0;
@@ -255,3 +248,5 @@ License along with this program. If not \, see <http://www.gnu.org/licenses/>.
 #X connect 79 1 75 0;
 #X connect 79 2 80 0;
 #X connect 80 0 11 0;
+#X connect 81 0 65 5;
+#X connect 82 0 66 5;

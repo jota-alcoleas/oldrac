@@ -2,14 +2,15 @@
     "display" : "Rhodey",
     "parameters" :  [ 
         ["pitch","r_trans","Transpose",-12,12,-12],
-        ["pct","r_tone","Tone",0,100,0],
         ["pct","r_mod","Wave",0,100,0],
         ["time","r_decay","Decay Time",5,10000,5000],
+		["time","r_release","Release Time",5,10000,2000],
+        ["pct","r_tone","Tone",0,100,0],
         ["pitch","pb_range","Pb Range",0,48,2]
     ],
     "pages" : [ 
-        ["pg_main","Main",["r_trans","r_tone","r_mod","r_decay"]],
-        ["pg_other","Other",["pb_range"]]
+        ["pg_main","Main",["r_trans","r_release","r_mod","r_decay"]],
+        ["pg_other","Other",["pb_range", "r_tone"]]
     ]
 }
 
