@@ -1,4 +1,4 @@
-#N canvas 721 26 720 847 10;
+#N canvas 720 25 720 847 10;
 #N canvas 0 32 1440 819 decentKick 0;
 #X obj 170 -230 bng 24 250 50 0 empty empty empty 17 7 0 10 #00fc04
 #000000 #000000;
@@ -12,9 +12,9 @@
 #X text 248 -1 <- Sine Waveshaper;
 #X text 213 -114 <- Pitch Bend;
 #X obj 317 -111 hsl 128 15 6 100 0 0 empty empty empty -2 -8 0 10 #fcfcfc
-#000000 #000000 3040 1;
+#000000 #000000 0 1;
 #X obj 313 44 hsl 128 15 0.01 1 0 0 empty empty empty -2 -8 0 10 #fcfcfc
-#000000 #000000 1900 1;
+#000000 #000000 0 1;
 #X floatatom 313 69 5 0 0 0 - - -, f 5;
 #X obj 308 104 * 1000;
 #X obj 178 120 *~;
@@ -40,15 +40,15 @@
 #X obj 470 75 bp~ 0 4;
 #X obj 156 -15 *~ 22;
 #X obj 466 -205 hradio 15 1 0 8 empty empty empty 0 -8 0 10 #fcfcfc
-#000000 #000000 2;
+#000000 #000000 0;
 #X obj 486 -140 * 10;
 #X floatatom 521 -105 5 0 0 0 - - -, f 5;
 #X obj 566 -175 hsl 128 15 10 20 0 0 empty empty empty -2 -8 0 10 #fcfcfc
-#000000 #000000 5400 1;
+#000000 #000000 0 1;
 #X obj 511 -180 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
 #000000 #000000;
 #X obj 285 305 vsl 15 128 0 0.9 0 0 empty empty empty 0 -9 0 10 #fcfcfc
-#000000 #000000 9000 1;
+#000000 #000000 0 1;
 #X obj 195 310 *~ 0.5, f 9;
 #X obj 34 -239 inlet;
 #X floatatom 317 -88 5 0 0 0 - - -, f 5;
@@ -270,16 +270,18 @@
 #X obj 175 265 throw~ hihatOut;
 #X obj 105 350 throw~ kickOut;
 #X obj 140 305 throw~ snareOut;
-#X obj 330 420 outlet~;
+#X obj 180 510 outlet~;
 #X obj 100 120 inlet;
 #X obj 180 120 inlet;
 #X obj 240 150 inlet;
+#X obj 290 540 outlet~;
+#X obj 380 530 outlet~;
 #X connect 0 0 4 0;
 #X connect 0 0 6 0;
 #X connect 1 0 5 0;
-#X connect 1 0 6 0;
+#X connect 1 0 10 0;
 #X connect 2 0 3 0;
-#X connect 2 0 6 0;
+#X connect 2 0 11 0;
 #X connect 7 0 0 0;
 #X connect 8 0 1 0;
 #X connect 9 0 2 0;
