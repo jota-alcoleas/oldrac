@@ -95,7 +95,7 @@
 #X connect 39 0 42 0;
 #X connect 40 0 0 0;
 #X restore 105 330 pd decentKick;
-#N canvas 0 22 450 300 decentSnare 0;
+#N canvas 0 25 1440 847 decentSnare 1;
 #X obj 176 -526 bng 24 250 50 0 empty empty empty 17 7 0 10 #00fc04
 #000000 #000000;
 #X obj 176 -497 t b b;
@@ -118,21 +118,21 @@
 #X text 191 -527 –– SNARE DRUM –––––––––––––––––––––
 ;
 #X obj 291 -561 hsl 128 15 0.01 8 0 0 empty empty empty -2 -8 0 10
-#fcfcfc #000000 #000000 0 1;
+#fcfcfc #000000 #000000 4400 1;
 #X obj 436 -561 hsl 128 15 0.01 8 0 0 empty empty empty -2 -8 0 10
-#fcfcfc #000000 #000000 0 1;
+#fcfcfc #000000 #000000 2900 1;
 #X obj 296 -316 hsl 128 15 0.01 4000 0 0 empty empty empty -2 -8 0
-10 #fcfcfc #000000 #000000 0 1;
+10 #fcfcfc #000000 #000000 6300 1;
 #X obj 454 -322 hsl 128 15 0.01 8000 0 0 empty empty empty -2 -8 0
-10 #fcfcfc #000000 #000000 0 1;
+10 #fcfcfc #000000 #000000 2500 1;
 #X obj 519 -411 hsl 128 15 0.01 5 0 0 empty empty empty -2 -8 0 10
-#fcfcfc #000000 #000000 0 1;
+#fcfcfc #000000 #000000 2300 1;
 #X obj 514 -447 hsl 128 15 0.01 8000 0 0 empty empty empty -2 -8 0
-10 #fcfcfc #000000 #000000 0 1;
+10 #fcfcfc #000000 #000000 2100 1;
 #X obj 304 -251 hsl 128 15 100 1000 0 0 empty empty empty -2 -8 0 10
-#fcfcfc #000000 #000000 0 1;
+#fcfcfc #000000 #000000 4400 1;
 #X obj 233 -287 vsl 15 128 0 0.9 0 0 empty empty empty 0 -9 0 10 #fcfcfc
-#000000 #000000 0 1;
+#000000 #000000 4900 1;
 #X obj 143 -282 *~ 0.5, f 9;
 #X obj 92 -522 inlet;
 #X obj 43 -187 outlet~;
