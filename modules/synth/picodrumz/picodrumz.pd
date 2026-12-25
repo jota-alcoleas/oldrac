@@ -1,7 +1,6 @@
 #N canvas 720 25 720 847 10;
 #N canvas 0 32 1440 819 decentKick 0;
-#X obj 170 -230 bng 24 250 50 0 empty empty empty 17 7 0 10 #00fc04
-#000000 #000000;
+#X obj 170 -230 bng 24 250 50 0 empty empty empty 17 7 0 10 #00fc04 #000000 #000000;
 #X msg 148 -185 0 \, 1 200;
 #X obj 153 -148 line~;
 #X text 318 -161 <- Ramp Generator;
@@ -11,11 +10,9 @@
 #X obj 153 77 lop~ 1000;
 #X text 248 -1 <- Sine Waveshaper;
 #X text 213 -114 <- Pitch Bend;
-#X obj 317 -111 hsl 128 15 6 100 0 0 empty empty empty -2 -8 0 10 #fcfcfc
-#000000 #000000 0 1;
-#X obj 313 44 hsl 128 15 0.01 1 0 0 empty empty empty -2 -8 0 10 #fcfcfc
-#000000 #000000 0 1;
-#X floatatom 313 69 5 0 0 0 - - -, f 5;
+#X obj 317 -111 hsl 128 15 6 100 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 313 44 hsl 128 15 0.01 1 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X floatatom 313 69 5 0 0 0 - - - 0;
 #X obj 308 104 * 1000;
 #X obj 178 120 *~;
 #X obj 470 -70 phasor~ 350;
@@ -28,30 +25,23 @@
 #X obj 629 -7 noise~;
 #X obj 629 22 /~ 4;
 #X obj 470 46 +~;
-#X obj 663 -75 hsl 128 15 1 10 0 0 empty empty empty -2 -8 0 10 #fcfcfc
-#000000 #000000 0 1;
-#X floatatom 705 -44 5 0 0 0 - - -, f 5;
-#X obj 638 33 hsl 128 15 1 16 0 0 empty empty empty -2 -8 0 10 #fcfcfc
-#000000 #000000 0 1;
-#X floatatom 663 63 5 0 0 0 - - -, f 5;
-#X obj 636 89 hsl 128 15 1 6000 0 0 empty empty empty -2 -8 0 10 #fcfcfc
-#000000 #000000 0 1;
-#X floatatom 645 96 5 0 0 0 - - -, f 5;
+#X obj 663 -75 hsl 128 15 1 10 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X floatatom 705 -44 5 0 0 0 - - - 0;
+#X obj 638 33 hsl 128 15 1 16 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X floatatom 663 63 5 0 0 0 - - - 0;
+#X obj 636 89 hsl 128 15 1 6000 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X floatatom 645 96 5 0 0 0 - - - 0;
 #X obj 470 75 bp~ 0 4;
 #X obj 156 -15 *~ 22;
-#X obj 466 -205 hradio 15 1 0 8 empty empty empty 0 -8 0 10 #fcfcfc
-#000000 #000000 0;
+#X obj 466 -205 hradio 15 1 0 8 empty empty empty 0 -8 0 10 #fcfcfc #000000 #000000 0;
 #X obj 486 -140 * 10;
-#X floatatom 521 -105 5 0 0 0 - - -, f 5;
-#X obj 566 -175 hsl 128 15 10 20 0 0 empty empty empty -2 -8 0 10 #fcfcfc
-#000000 #000000 0 1;
-#X obj 511 -180 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
-#000000 #000000;
-#X obj 285 305 vsl 15 128 0 0.9 0 0 empty empty empty 0 -9 0 10 #fcfcfc
-#000000 #000000 0 1;
+#X floatatom 521 -105 5 0 0 0 - - - 0;
+#X obj 566 -175 hsl 128 15 10 20 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 511 -180 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000 #000000;
+#X obj 285 305 vsl 15 128 0 0.9 0 0 empty empty empty 0 -9 0 10 #fcfcfc #000000 #000000 0 1;
 #X obj 195 310 *~ 0.5, f 9;
 #X obj 34 -239 inlet;
-#X floatatom 317 -88 5 0 0 0 - - -, f 5;
+#X floatatom 317 -88 5 0 0 0 - - - 0;
 #X obj 115 425 outlet~;
 #X connect 0 0 1 0;
 #X connect 1 0 2 0;
@@ -94,10 +84,9 @@
 #X connect 38 0 39 1;
 #X connect 39 0 42 0;
 #X connect 40 0 0 0;
-#X restore 105 330 pd decentKick;
-#N canvas 0 25 1440 847 decentSnare 1;
-#X obj 176 -526 bng 24 250 50 0 empty empty empty 17 7 0 10 #00fc04
-#000000 #000000;
+#X restore 114 330 pd decentKick;
+#N canvas 0 25 1440 847 decentSnare 0;
+#X obj 176 -526 bng 24 250 50 0 empty empty empty 17 7 0 10 #00fc04 #000000 #000000;
 #X obj 176 -497 t b b;
 #X msg 176 -468 1 \, 0 100;
 #X obj 176 -439 line~;
@@ -115,24 +104,15 @@
 #X obj 250 -405 osc~ 200;
 #X text 445 -488 // SNARES;
 #X text 250 -430 // DRUM;
-#X text 191 -527 –– SNARE DRUM –––––––––––––––––––––
-;
-#X obj 291 -561 hsl 128 15 0.01 8 0 0 empty empty empty -2 -8 0 10
-#fcfcfc #000000 #000000 4400 1;
-#X obj 436 -561 hsl 128 15 0.01 8 0 0 empty empty empty -2 -8 0 10
-#fcfcfc #000000 #000000 2900 1;
-#X obj 296 -316 hsl 128 15 0.01 4000 0 0 empty empty empty -2 -8 0
-10 #fcfcfc #000000 #000000 6300 1;
-#X obj 454 -322 hsl 128 15 0.01 8000 0 0 empty empty empty -2 -8 0
-10 #fcfcfc #000000 #000000 2500 1;
-#X obj 519 -411 hsl 128 15 0.01 5 0 0 empty empty empty -2 -8 0 10
-#fcfcfc #000000 #000000 2300 1;
-#X obj 514 -447 hsl 128 15 0.01 8000 0 0 empty empty empty -2 -8 0
-10 #fcfcfc #000000 #000000 2100 1;
-#X obj 304 -251 hsl 128 15 100 1000 0 0 empty empty empty -2 -8 0 10
-#fcfcfc #000000 #000000 4400 1;
-#X obj 233 -287 vsl 15 128 0 0.9 0 0 empty empty empty 0 -9 0 10 #fcfcfc
-#000000 #000000 4900 1;
+#X text 191 -527 –– SNARE DRUM –––––––––––––––––––––;
+#X obj 291 -561 hsl 128 15 0.01 8 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 436 -561 hsl 128 15 0.01 8 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 296 -316 hsl 128 15 0.01 4000 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 454 -322 hsl 128 15 0.01 8000 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 519 -411 hsl 128 15 0.01 5 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 514 -447 hsl 128 15 0.01 8000 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 304 -251 hsl 128 15 100 1000 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 233 -287 vsl 15 128 0 0.9 0 0 empty empty empty 0 -9 0 10 #fcfcfc #000000 #000000 0 1;
 #X obj 143 -282 *~ 0.5, f 9;
 #X obj 92 -522 inlet;
 #X obj 43 -187 outlet~;
@@ -163,10 +143,9 @@
 #X connect 26 0 27 1;
 #X connect 27 0 29 0;
 #X connect 28 0 0 0;
-#X restore 140 285 pd decentSnare;
-#N canvas 0 22 1608 887 decentHihat 0;
-#X obj 81 393 bng 24 250 50 0 empty empty empty 17 7 0 10 #00fc04 #000000
-#000000;
+#X restore 223 330 pd decentSnare;
+#N canvas -1 26 721 847 decentHihat 1;
+#X obj 81 393 bng 24 250 50 0 empty empty empty 17 7 0 10 #00fc04 #000000 #000000;
 #X obj 81 451 line~;
 #X obj 81 480 pow~ 4;
 #X obj 85 515 *~;
@@ -187,29 +166,22 @@
 #X text 208 515 // 3-Pole Highpass;
 #X obj 208 398 +~;
 #X text 208 252 // DETUNED OSCILLATORS;
-#X text 81 222 –– HIHAT –––––––––––––––––––––––––––
-;
-#X obj 173 142 hsl 128 15 0 10 0 0 empty empty empty -2 -8 0 10 #fcfcfc
-#000000 #000000 5080 1;
-#X floatatom 173 167 5 0 0 0 - - -, f 5;
-#X obj 241 175 hsl 128 15 0 100 0 0 empty empty empty -2 -8 0 10 #fcfcfc
-#000000 #000000 1270 1;
-#X floatatom 200 185 5 0 0 0 - - -, f 5;
-#X obj 341 242 hsl 128 15 10 4000 0 0 empty empty empty -2 -8 0 10
-#fcfcfc #000000 #000000 0 1;
-#X floatatom 316 220 5 0 0 0 - - -, f 5;
-#X obj 531 222 hsl 128 15 10 4000 0 0 empty empty empty -2 -8 0 10
-#fcfcfc #000000 #000000 0 1;
-#X floatatom 531 247 5 0 0 0 - - -, f 5;
-#X obj 421 120 hsl 128 15 10 0.5 0 0 empty empty empty -2 -8 0 10 #fcfcfc
-#000000 #000000 8021 1;
-#X floatatom 411 145 5 0 0 0 - - -, f 5;
+#X text 81 222 –– HIHAT –––––––––––––––––––––––––––;
+#X obj 173 142 hsl 128 15 0 10 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X floatatom 173 167 5 0 0 0 - - - 0;
+#X obj 271 176 hsl 128 15 0 100 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X floatatom 200 185 5 0 0 0 - - - 0;
+#X obj 341 242 hsl 128 15 10 4000 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X floatatom 316 220 5 0 0 0 - - - 0;
+#X obj 531 222 hsl 128 15 10 4000 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X floatatom 531 247 5 0 0 0 - - - 0;
+#X obj 421 120 hsl 128 15 10 0.5 0 0 empty empty empty -2 -8 0 10 #fcfcfc #000000 #000000 0 1;
+#X floatatom 411 145 5 0 0 0 - - - 0;
 #X msg 321 445 6000;
 #X msg 371 445 8000;
 #X msg 431 445 10000;
-#X obj 420 560 vsl 15 128 0 0.9 0 0 empty empty empty 0 -9 0 10 #fcfcfc
-#000000 #000000 8467 1;
-#X obj 50 255 inlet;
+#X obj 420 560 vsl 15 128 0 0.9 0 0 empty empty empty 0 -9 0 10 #fcfcfc #000000 #000000 0 1;
+#X obj 47 27 inlet;
 #X obj 330 565 *~ 0.9, f 9;
 #X obj 460 545 loadbang;
 #X msg 460 570 0.6;
@@ -218,6 +190,10 @@
 #X obj 391 28 loadbang;
 #X msg 391 53 10;
 #X obj 315 625 outlet~;
+#X obj 162 87 hradio 15 1 0 10 empty empty empty 0 -8 0 10 #fcfcfc #000000 #000000 0;
+#X obj 46 109 t b i;
+#X obj 162 107 * 0.2;
+#X floatatom 47 48 5 0 0 0 - - - 0;
 #X connect 0 0 17 0;
 #X connect 1 0 2 0;
 #X connect 2 0 3 0;
@@ -257,7 +233,7 @@
 #X connect 34 0 5 1;
 #X connect 34 0 4 1;
 #X connect 35 0 37 1;
-#X connect 36 0 0 0;
+#X connect 36 0 48 0;
 #X connect 37 0 44 0;
 #X connect 38 0 39 0;
 #X connect 39 0 35 0;
@@ -266,23 +242,22 @@
 #X connect 41 0 30 0;
 #X connect 42 0 43 0;
 #X connect 43 0 24 0;
-#X restore 175 245 pd decentHihat;
-#X obj 175 265 throw~ hihatOut;
-#X obj 105 350 throw~ kickOut;
-#X obj 140 305 throw~ snareOut;
-#X obj 180 510 outlet~;
-#X obj 100 120 inlet;
-#X obj 180 120 inlet;
-#X obj 240 150 inlet;
-#X obj 290 540 outlet~;
-#X obj 380 530 outlet~;
-#X connect 0 0 4 0;
-#X connect 0 0 6 0;
-#X connect 1 0 5 0;
-#X connect 1 0 10 0;
-#X connect 2 0 3 0;
-#X connect 2 0 11 0;
-#X connect 7 0 0 0;
-#X connect 8 0 1 0;
-#X connect 9 0 2 0;
+#X connect 45 0 47 0;
+#X connect 46 0 0 0;
+#X connect 46 1 45 0;
+#X connect 47 0 22 0;
+#X connect 48 0 46 0;
+#X restore 335 330 pd decentHihat;
+#X obj 114 360 outlet~;
+#X obj 114 300 inlet;
+#X obj 223 300 inlet;
+#X obj 335 300 inlet;
+#X obj 223 360 outlet~;
+#X obj 335 360 outlet~;
+#X connect 0 0 3 0;
+#X connect 1 0 7 0;
+#X connect 2 0 8 0;
+#X connect 4 0 0 0;
+#X connect 5 0 1 0;
+#X connect 6 0 2 0;
 #X coords 0 0 1 1 105 35 0;
