@@ -1,0 +1,3 @@
+a8cce6deab3d1b8189592cf9549ca686cc184a69  eq4/deploy.sh
+5319b4a311757dafeaa62cd0643070f63ba2b807  eq4/module.json
+34cacf055811f7e5da4e036133fdf52f299603b5  eq4/module.pd

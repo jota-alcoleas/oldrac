@@ -1,6 +1,13 @@
 {
     "display" : "PicoDrumz",
-    "parameters" :  [ 
+    "parameters" :  [
+       ["pct","s-t-decay","STD",0.01,8,4],
+       ["pct","s-n-decay","STD",0.01,8,4],
+       ["pct","s-n-bright","STD",0.01,8000,4000],
+       ["pct","s-n-bp-q","STD",0.01,5,4],
+       ["pct","s-n-bp-f","STD",0.01,8000,4000],
+       ["pct","s-decay","STD",0.01,4000,4000],
+       ["pct","s-decay","STD",100,1000,200]
     ],
     "pages" : [ 
         ["pg_main","Main",[]],
