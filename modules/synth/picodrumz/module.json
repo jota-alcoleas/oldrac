@@ -1,15 +1,20 @@
 {
     "display" : "PicoDrumz",
     "parameters" :  [
-       ["pct","dclip_dw","Dry/Wet",0,100,50],	    
-       ["pct","dclip_level","Amount",0,100,50],
-       ["float","dclip_top","Top Clip",0,1,0.9],
-       ["float","dclip_bott","Bottom Clip",-1,0,-0.9],
+       ["pct","dclip_dw-sn","Dry/Wet",0,100,50],	    
+       ["pct","dclip_level-sn","Amount",0,100,50],
+       ["float","dclip_top-sn","Top Clip",0,1,0.9],
+       ["float","dclip_bott-sn","Bottom Clip",-1,0,-0.9],
+       ["pct","dclip_dw-hh","Dry/Wet",0,100,50],	    
+       ["pct","dclip_level-hh","Amount",0,100,50],
+       ["float","dclip_top-hh","Top Clip",0,1,0.9],
+       ["float","dclip_bott-hh","Bottom Clip",-1,0,-0.9],
        ["pct","s-n-decay","Decay",0,10,4],
        ["pct","s-n-filter","Filter",0.01,8000,4000]
     ],
     "pages" : [ 
         ["pg_snare","Snare",["s-n-decay", "s-n-filter"]],
-        ["pg_hhat","Hi-Hat",["dclip_dw","dclip_level","dclip_top","dclip_bott"]]
+        ["pg_snare_dist","Snare Dist",["dclip_dw-sn","dclip_level-sn","dclip_top-sn","dclip_bott-sn"]],
+        ["pg_hhat","Hi-Hat",["dclip_dw-hh","dclip_level-hh","dclip_top-hh","dclip_bott-hh"]]
     ]
 }
