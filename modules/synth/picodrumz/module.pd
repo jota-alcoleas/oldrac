@@ -10,7 +10,7 @@
 #X obj 503 238 r fsIn-\$1;
 #X obj 405 186 r ctrlIn-\$1;
 #X obj 405 491 s ctrlOut-\$1;
-#N canvas 0 25 1177 847 synth 0;
+#N canvas 0 25 1177 847 synth 1;
 #X obj 406 34 inlet;
 #X obj 295 670 outlet~;
 #X obj 389 507 *~;
