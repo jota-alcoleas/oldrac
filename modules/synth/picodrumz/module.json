@@ -1,6 +1,7 @@
 {
     "display" : "PicoDrumz",
     "parameters" :  [
+       ["pct","dclip_dw","Dry/Wet",0,100,50],	    
        ["pct","dclip_level","Amount",0,100,50],
        ["float","dclip_top","Top Clip",0,1,0.9],
        ["float","dclip_bott","Bottom Clip",-1,0,-0.9],
@@ -9,6 +10,6 @@
     ],
     "pages" : [ 
         ["pg_snare","Snare",["s-n-decay", "s-n-filter"]],
-        ["pg_hhat","Hi-Hat",["dclip_level","dclip_top","dclip_bott"]]
+        ["pg_hhat","Hi-Hat",["dclip_dw","dclip_level","dclip_top","dclip_bott"]]
     ]
 }
