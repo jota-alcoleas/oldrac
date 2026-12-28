@@ -9,10 +9,13 @@
        ["pct","dclip_level-hh","Amount",0,100,50],
        ["float","dclip_top-hh","Top Clip",0,1,0.9],
        ["float","dclip_bott-hh","Bottom Clip",-1,0,-0.9],
-       ["pct","s-n-decay","Decay",0,10,4],
-       ["pct","s-n-filter","Filter",0.01,8000,4000]
+       ["pct","k-bend","Bend",5,25,10],
+       ["pct","k-lpf","LPF",10,2500,2000],
+       ["pct","s-n-decay","Decay",0,6,4],
+       ["pct","s-n-filter","Filter",1000,6000,4000]
     ],
     "pages" : [ 
+        ["pg_kick","Kick",["k-lpf", "k-bend"]],
         ["pg_snare","Snare",["s-n-decay", "s-n-filter"]],
         ["pg_snare_dist","Snare Dist",["dclip_dw-sn","dclip_level-sn","dclip_top-sn","dclip_bott-sn"]],
         ["pg_hhat","Hi-Hat",["dclip_dw-hh","dclip_level-hh","dclip_top-hh","dclip_bott-hh"]]
