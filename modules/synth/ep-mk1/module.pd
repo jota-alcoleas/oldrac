@@ -1,4 +1,4 @@
-#N canvas -1 26 721 847 10;
+#N canvas 0 25 721 847 10;
 #X obj 304 186 r notesIn-\$1;
 #X obj 304 491 s notesOut-\$1;
 #X obj 25 186 inlet~ inL-\$1;
@@ -9,11 +9,11 @@
 #X obj 504 211 r expIn-\$1;
 #X obj 503 238 r fsIn-\$1;
 #X text 57 76 Fender Rhodes style voice using rjdj rhodey abstraction \, which is itself based on the STK Rhodey code;
-#N canvas 280 25 1130 847 synth 0;
+#N canvas 280 25 1130 847 synth 1;
 #X obj 50 560 outlet~;
 #X obj 50 179 inlet;
 #X obj 609 179 inlet ctrl;
-#X obj 50 215 EP-mk1;
+#X obj 50 215 EP-MK1;
 #X connect 1 0 3 0;
 #X connect 2 0 3 1;
 #X connect 3 0 0 0;
