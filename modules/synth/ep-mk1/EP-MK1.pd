@@ -35288,6 +35288,7 @@
 #X obj 920 56 sel 64;
 #X obj 21 644 outlet~;
 #X obj 728 233 unpack 0 0 0;
+#X obj 675 213 notein;
 #X connect 0 0 1 0;
 #X connect 2 0 202 0;
 #X connect 3 0 4 0;
@@ -35368,4 +35369,6 @@
 #X connect 203 0 196 0;
 #X connect 203 1 196 1;
 #X connect 203 1 38 0;
+#X connect 204 0 196 0;
+#X connect 204 1 196 1;
 #X coords 0 -1 1 1 566 325 2 10 10;
