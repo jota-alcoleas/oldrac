@@ -12,7 +12,7 @@
 #X text 68 37 C&G Rhodey synth;
 #X obj 405 186 r ctrlIn-\$1;
 #X obj 405 491 s ctrlOut-\$1;
-#X obj 62 315 EP-MK1;
+#X obj 62 315 EP-MK1 \$1;
 #X connect 0 0 13 0;
 #X connect 13 0 4 0;
 #X connect 13 0 5 0;
